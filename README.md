@@ -1,3 +1,9 @@
 # raki-dots
+the dotfiles include configurations for the following in bspwm:
 
-braaaaaapft
+* dunst
+* polybar
+* picom
+* nvim
+* st
+* sxhkd
